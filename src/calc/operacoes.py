@@ -1,4 +1,4 @@
-"""Operações aritméticas simples."""
+"""Operações aritméticas simples: soma, subtração, divisão e média."""
 
 
 def soma(a: float, b: float) -> float:
