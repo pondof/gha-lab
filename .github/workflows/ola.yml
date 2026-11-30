@@ -1,0 +1,20 @@
+name: 01 - Olá
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  ola:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Saudação
+        run: |
+          echo "Olá, ${{ github.actor }}! Evento: ${{ github.event_name }}"
+
+      - name: Ambiente do runner
+        run: |
+          echo "SO do runner: $RUNNER_OS"
+          uname -a
+          python3 --version
+          ls -la
