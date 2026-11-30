@@ -6,7 +6,12 @@ on:
       nome:
         description: "Quem você quer cumprimentar?"
         required: true
+        type: choice
         default: "turma"
+        options:
+          - turma
+          - professor
+          - monitor
   push:
     paths:
       - "src/**"
